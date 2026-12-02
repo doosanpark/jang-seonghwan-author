@@ -3,6 +3,7 @@
 // 판매처 노출 순서: 갓피플을 맨 앞에 둔다.
 const STORES = [
   { key: "godpeople", name: "갓피플", note: "기독교 전문" },
+  { key: "booklab", name: "북랩", note: "" },
   { key: "kyobo", name: "교보문고", note: "" },
   { key: "aladin", name: "알라딘", note: "" },
   { key: "yes24", name: "YES24", note: "" },
