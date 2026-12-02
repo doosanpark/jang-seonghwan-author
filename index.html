@@ -142,6 +142,56 @@
     </noscript>
   </section>
 
+  <!-- 대표 시리즈 -->
+  <section id="series" class="section series" aria-labelledby="seriesTitle">
+    <div class="container series-inner">
+      <div class="series-copy">
+        <p class="eyebrow eyebrow--gold">SERIES · 매년 새 본문으로</p>
+        <h2 class="section-title section-title--light" id="seriesTitle">순례자의 노트</h2>
+        <p class="series-sub">말씀묵상 &amp; 기도훈련집</p>
+        <p class="series-body">
+          ‘말씀으로 말씀을 이해하는’ 방식에 따라 매일 구약 한 구절과 신약 한 구절을 읽고 묵상합니다.
+          디트리히 본회퍼가 생애 마지막 순간까지 붙들고 있었다고 전해지는 헤른후트 공동체의 성경 묵상집에서 본문을 가져왔습니다.
+        </p>
+        <ol class="steps">
+          <li><span class="step-num">01</span><span class="step-name">읽기</span><span class="step-desc">구약·신약 두 구절을 반복해 읽고</span></li>
+          <li><span class="step-num">02</span><span class="step-name">필사</span><span class="step-desc">손으로 옮겨 적으며 머물고</span></li>
+          <li><span class="step-num">03</span><span class="step-name">묵상</span><span class="step-desc">두 구절이 비추는 뜻을 새기고</span></li>
+          <li><span class="step-num">04</span><span class="step-name">기도</span><span class="step-desc">말씀의 은혜로 기도에 나아갑니다</span></li>
+        </ol>
+        <!-- 최신판 링크는 script.js가 도서 데이터에서 다시 맞춘다 -->
+        <a class="btn btn-cream" id="seriesLatest" href="book.html?no=169669169">최신판 보기</a>
+      </div>
+      <ul class="series-shelf" id="seriesShelf" aria-label="순례자의 노트 연도별 도서">
+        <!-- Injected by script.js -->
+      </ul>
+    </div>
+  </section>
+
+  <!-- 저자 -->
+  <section id="authors" class="section authors" aria-labelledby="authorsTitle">
+    <div class="container author-feature">
+      <figure class="author-figure">
+        <img class="author-portrait" src="author.jpg" alt="장성환 목사" width="600" height="798" loading="lazy">
+      </figure>
+      <div class="author-body">
+        <p class="eyebrow">AUTHOR</p>
+        <h2 class="section-title" id="authorsTitle">저자 소개</h2>
+        <p class="author-role">저자 · 목사 · 사진</p>
+        <h3 class="author-name">장성환</h3>
+        <p class="author-bio">매년 「순례자의 노트」를 집필하며 성도들과 함께 말씀묵상과 기도훈련의 길을 걷습니다. 「십자가 영성」에는 일상 속 은혜를 포착한 사진을 담았습니다.</p>
+        <dl class="author-facts">
+          <div><dt>사역</dt><dd>창의진교회 담임목사</dd></div>
+          <div><dt>집필</dt><dd>「순례자의 노트」 2022–2026</dd></div>
+          <div><dt>사진</dt><dd>「십자가 영성」</dd></div>
+        </dl>
+        <p class="author-shelf-label">장성환의 책</p>
+        <!-- 표지 목록은 script.js가 도서 데이터에서 저자 이름으로 골라 채운다 -->
+        <ul class="author-shelf" id="authorShelf" aria-label="장성환의 책"></ul>
+      </div>
+    </div>
+  </section>
+
   <!-- 출판사 철학 -->
   <section id="about" class="section manifesto" aria-labelledby="aboutTitle">
     <p class="manifesto-mark" aria-hidden="true">HUMILITAS</p>
@@ -182,57 +232,7 @@
     </div>
   </section>
 
-  <!-- 대표 시리즈 -->
-  <section id="series" class="section series" aria-labelledby="seriesTitle">
-    <div class="container series-inner">
-      <div class="series-copy">
-        <p class="eyebrow eyebrow--gold">SERIES · 매년 새 본문으로</p>
-        <h2 class="section-title section-title--light" id="seriesTitle">순례자의 노트</h2>
-        <p class="series-sub">말씀묵상 &amp; 기도훈련집</p>
-        <p class="series-body">
-          ‘말씀으로 말씀을 이해하는’ 방식에 따라 매일 구약 한 구절과 신약 한 구절을 읽고 묵상합니다.
-          디트리히 본회퍼가 생애 마지막 순간까지 붙들고 있었다고 전해지는 헤른후트 공동체의 성경 묵상집에서 본문을 가져왔습니다.
-        </p>
-        <ol class="steps">
-          <li><span class="step-num">01</span><span class="step-name">읽기</span><span class="step-desc">구약·신약 두 구절을 반복해 읽고</span></li>
-          <li><span class="step-num">02</span><span class="step-name">필사</span><span class="step-desc">손으로 옮겨 적으며 머물고</span></li>
-          <li><span class="step-num">03</span><span class="step-name">묵상</span><span class="step-desc">두 구절이 비추는 뜻을 새기고</span></li>
-          <li><span class="step-num">04</span><span class="step-name">기도</span><span class="step-desc">말씀의 은혜로 기도에 나아갑니다</span></li>
-        </ol>
-        <!-- 최신판 링크는 script.js가 도서 데이터에서 다시 맞춘다 -->
-        <a class="btn btn-cream" id="seriesLatest" href="book.html?no=169669169">최신판 보기</a>
-      </div>
-      <ul class="series-shelf" id="seriesShelf" aria-label="순례자의 노트 연도별 도서">
-        <!-- Injected by script.js -->
-      </ul>
-    </div>
-  </section>
-
   <!-- 전체 도서 -->
-
-  <section id="authors" class="section section--alt authors" aria-labelledby="authorsTitle">
-    <div class="container author-feature">
-      <figure class="author-figure">
-        <img class="author-portrait" src="author.jpg" alt="장성환 목사" width="600" height="798" loading="lazy">
-      </figure>
-      <div class="author-body">
-        <p class="eyebrow">AUTHOR</p>
-        <h2 class="section-title" id="authorsTitle">저자 소개</h2>
-        <p class="author-role">저자 · 목사 · 사진</p>
-        <h3 class="author-name">장성환</h3>
-        <p class="author-bio">매년 「순례자의 노트」를 집필하며 성도들과 함께 말씀묵상과 기도훈련의 길을 걷습니다. 「십자가 영성」에는 일상 속 은혜를 포착한 사진을 담았습니다.</p>
-        <dl class="author-facts">
-          <div><dt>사역</dt><dd>창의진교회 담임목사</dd></div>
-          <div><dt>집필</dt><dd>「순례자의 노트」 2022–2026</dd></div>
-          <div><dt>사진</dt><dd>「십자가 영성」</dd></div>
-        </dl>
-        <p class="author-shelf-label">장성환의 책</p>
-        <!-- 표지 목록은 script.js가 도서 데이터에서 저자 이름으로 골라 채운다 -->
-        <ul class="author-shelf" id="authorShelf" aria-label="장성환의 책"></ul>
-      </div>
-    </div>
-  </section>
-
   <section id="books" class="section books" aria-labelledby="booksTitle">
     <div class="container">
       <div class="section-head">
@@ -251,7 +251,6 @@
     </div>
   </section>
 
-  <!-- 저자 -->
   <!-- 구매처 · 문의 -->
   <section id="buy" class="buy" aria-labelledby="buyTitle">
     <div class="container buy-inner">
