@@ -1,8 +1,7 @@
 // 후밀리타스 도서 데이터 — index.html(표지 캐러셀)과 book.html(상세) 양쪽이 함께 쓴다.
 // category는 메인 카탈로그의 주제 필터(말씀묵상·영성·신학·교회론·기도)에 쓴다.
-// 서지 정보는 표지와 YES24를 대조해 정리했고, description은 YES24 '책소개'를 옮긴 것이다.
-// 판매 링크: 교보문고·알라딘·YES24는 상품 페이지 직링크, 갓피플은 검색 링크(상품 ID가 스크립트로
-// 렌더링돼 자동 수집이 어려움 — 직링크를 알게 되면 links.godpeople만 바꾸면 된다).
+// 서지 정보와 description은 후밀리타스가 작성한 도서 소개다.
+// links는 각 서점의 판매 페이지 주소이며, goodsNo는 표지 이미지를 불러오는 데도 쓰인다.
 const BOOKS = [
   {
     goodsNo: "182281390",
@@ -20,7 +19,7 @@ const BOOKS = [
       "삼위일체 하나님은 분명히 살아계십니다. 그 증거는 성경에 있는 하나님의 지혜입니다. 전지전능하신 창조주만이 밝히실 수 있는 지혜가 성경에 계시되어 있습니다. 인간은 생각할 수도 없고 상상할 수도 없는 신의 지혜가 성경에 있습니다. 그런 지혜를 통해 하나님의 존재하심을 확인할 수 있습니다. 신의 지혜가 있다면 신의 존재 또한 확실하기 때문입니다. 성경에 인생을 위한 모든 지혜가 담겨 있습니다. 일상의 지혜, 고난의 지혜, 죽음의 지혜, 그리고 구원의 지혜가 성경 안에 있습니다. 그러므로 성경을 믿고 말씀에 순종하는 사람이 참으로 지혜로운 사람입니다. 그는 ‘인생무상 삶의 회의’와 죽음이 주는 두려움을 이기고 영원한 생명과 기쁨을 얻습니다.",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EC%9D%B8%EA%B0%84%2C%20%EC%8B%A0%EC%9D%84%20%EB%8B%AE%EC%9D%80%20%EC%A7%90%EC%8A%B9",
+      godpeople: "",
       kyobo: "https://product.kyobobook.co.kr/detail/S000219438711",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388044150",
       yes24: "https://www.yes24.com/product/goods/182281390",
@@ -46,7 +45,7 @@ const BOOKS = [
       "조용한 시간에 조용한 장소에서 이 책을 펴고 하루에 하나의 이야기와 사진을 묵상한다면 40일 뒤에는 분명 신앙에 대한 다른 마음과 자세를 갖게 될 것이다. 독자들이 이 책을 통해 십자가 앞에 서서 그 위에 달리신 그리스도를 바라보고 그리스도 안에서 나를 발견하는 은혜를 받게 안내하는 것이 이 책의 목적이다.",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EC%8B%AD%EC%9E%90%EA%B0%80%20%EC%98%81%EC%84%B1",
+      godpeople: "",
       kyobo: "https://product.kyobobook.co.kr/detail/S000219080834",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=384750259",
       yes24: "https://www.yes24.com/product/goods/175527591",
@@ -67,7 +66,7 @@ const BOOKS = [
       "『순례자의 노트』는 ‘말씀으로 말씀을 이해하는’ 방식에 따라 매일 구약의 한구절과 신약의 한 구절을 읽고 묵상하도록 구성되어 있습니다. 이 책에서 사용되는 구약과 신약의 구절들은 디트리히 본회퍼가 생애 마지막 순간까지 붙들고 있었다고 전해지는 헤른후트 공동체의 성경 묵상집에서 가져온 것입니다. 우리는 이렇게 선별된 구약과 신약의 각 구절을 반복해서 읽고, 필사하고, 묵상하는 과정을 통해 두 구절이 갖고 있는 본래의 의미가 더 선명하게 드러나는 것을 보게 됩니다. 말씀 속에 담긴 하나님의 마음과 뜻을 더욱 분명하고 풍성하게 이해할 수 있게 됩니다.",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EC%88%9C%EB%A1%80%EC%9E%90%EC%9D%98%20%EB%85%B8%ED%8A%B8",
+      godpeople: "",
       kyobo: "https://product.kyobobook.co.kr/detail/S000218845893",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=381536398",
       yes24: "https://www.yes24.com/product/goods/169669169",
@@ -88,7 +87,7 @@ const BOOKS = [
       "『순례자의 노트』는 ‘말씀으로 말씀을 이해하는’ 방식에 따라 매일 구약의 한구절과 신약의 한 구절을 읽고 묵상하도록 구성되어 있습니다. 이 책에서 사용되는 구약과 신약의 구절들은 디트리히 본회퍼가 생애 마지막 순간까지 붙들고 있었다고 전해지는 헤른후트 공동체의 성경 묵상집에서 가져온 것입니다. 우리는 이렇게 선별된 구약과 신약의 각 구절을 반복해서 읽고, 필사하고, 묵상하는 과정을 통해 두 구절이 갖고 있는 본래의 의미가 더 선명하게 드러나는 것을 보게 됩니다. 말씀 속에 담긴 하나님의 마음과 뜻을 더욱 분명하고 풍성하게 이해할 수 있게 됩니다.",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EC%88%9C%EB%A1%80%EC%9E%90%EC%9D%98%20%EB%85%B8%ED%8A%B8",
+      godpeople: "",
       kyobo: "https://product.kyobobook.co.kr/detail/S000215068400",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=354579818",
       yes24: "https://www.yes24.com/product/goods/140543644",
@@ -113,7 +112,7 @@ const BOOKS = [
       "‘내가 기도가 되면’ 지극히 거룩한 믿음의 사람이 될 수 있습니다.",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EB%82%98%EB%8A%94%20%EA%B8%B0%EB%8F%84%EB%9D%BC",
+      godpeople: "",
       kyobo: "https://product.kyobobook.co.kr/detail/S000214921886",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=353409300",
       yes24: "https://www.yes24.com/product/goods/139912594",
@@ -134,7 +133,7 @@ const BOOKS = [
       "『순례자의 노트』는 ‘말씀으로 말씀을 이해하는’ 방식에 따라 매일 구약의 한구절과 신약의 한 구절을 읽고 묵상하도록 구성되어 있다. 이 책에서 사용되는 구약과 신약의 구절들은 디트리히 본회퍼가 생애 마지막 순간까지 붙들고 있었다고 전해지는 헤른후트 공동체의 성경 묵상집에서 가져온 것이다. 우리는 이렇게 선별된 구약과 신약의 각 구절을 반복해서 읽고, 필사하고, 묵상하는 과정을 통해 두 구절이 갖고 있는 본래의 의미가 더 선명하게 드러나는 것을 보게 된다. 말씀 속에 담긴 하나님의 마음과 뜻을 더욱 분명하고 풍성하게 이해할 수 있게 된다.",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EC%88%9C%EB%A1%80%EC%9E%90%EC%9D%98%20%EB%85%B8%ED%8A%B8",
+      godpeople: "",
       kyobo: "https://product.kyobobook.co.kr/detail/S000211686069",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=330432297",
       yes24: "https://www.yes24.com/product/goods/124143290",
@@ -157,7 +156,7 @@ const BOOKS = [
       "교회는 근본적으로 하나님의 백성이 모여 하나님을 경배하는 곳이다. 하나님 나라의 영광을 체험하는 곳이다. 세례를 받고 죄 사함을 경험하며 영원한 생명을 얻는 곳이다. 세상을 사랑하고 사람을 구원하는 곳이다. 복음을 전하고 진리로 죄악을 이기는 곳이다. 이것이 성경이 말하는 교회의 본질이다. 찬양과 경배, 구원과 영생이 교회의 존재 이유고 목적이다.",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EC%84%B8%EC%83%81%20%EC%82%AC%EB%8A%94%20%ED%95%98%EB%8A%98%20%EB%B0%B1%EC%84%B1",
+      godpeople: "https://mall.godpeople.com/?G=9791197683725",
       kyobo: "https://product.kyobobook.co.kr/detail/S000201943001",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=316311217",
       yes24: "https://www.yes24.com/product/goods/118759248",
@@ -179,7 +178,7 @@ const BOOKS = [
       "힘들고 어려운 시대, 일상에서 말씀의 은혜를 누리고 더 깊이 주님과 교제할 수 있는 길은 무엇일까? 『순례자의 노트』는 저자가 목회 현장에서 성도들과 함께 이 질문에 답을 찾아가며 얻은 은혜의 결과다. 이 책은 저자가 오랜 시간 씨름하고 공부했던 기독교 영성의 주제들에서 건져 올린 보화들을 모아 매일 말씀묵상과 기도훈련을 할 수 있도록 만든 영성훈련집이다. 매년 새로운 본문으로 만들어지는 『순례자의노트 - 2023 말씀묵상 & 기도훈련집』은 말씀으로 무너진 삶을 다시 세우고 혼란한 세대 속에서 영적 분별력을 갖도록 돕는 길잡이다. 이 책을 따라 훈련하다 보면 하나님 중심의 말씀묵상과 기도훈련을 통해 말씀 속에 담긴 하나님의 뜻과 마음을 더욱 분명하게 이해하게 되고, 말씀의 은혜를 통해 기도로 나아가는 체험을 할 수 있을 것이다",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EC%88%9C%EB%A1%80%EC%9E%90%EC%9D%98%20%EB%85%B8%ED%8A%B8",
+      godpeople: "https://mall.godpeople.com/?G=9791197683718",
       kyobo: "https://product.kyobobook.co.kr/detail/S000200529462",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=307475294",
       yes24: "https://www.yes24.com/product/goods/116468638",
@@ -202,7 +201,7 @@ const BOOKS = [
       "한편, 이 책은 부록에서 삼성 고 이병철 회장이 남긴 24개 질문에 대한 답을 하고 있다. 고 이병철 회장이 죽음에 직면했을 때 가톨릭 신부에게 신과 죽음, 종교와 종말 등에 대한 질문을 던졌다. 이 24개의 질문은 상당히 보편적인 질문이고 많은 사람이 궁금해 하는 내용이다. 이 책은 이에 대한 답을 하고 있다.",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EC%8B%A0%EC%9D%98%20%EC%A7%80%ED%98%9C%20%EC%8B%A0%EC%9D%98%20%EC%A1%B4%EC%9E%AC",
+      godpeople: "https://mall.godpeople.com/?G=9791197683756",
       kyobo: "https://product.kyobobook.co.kr/detail/S000061532915",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=298690589",
       yes24: "https://www.yes24.com/product/goods/111102681",
@@ -223,7 +222,7 @@ const BOOKS = [
       "힘들고 어려운 코로나 시대, 일상에서 말씀의 은혜를 누리고 더 깊이 주님과 교제할 수 있는 길은 무엇일까? 『순례자의 노트』는 저자가 이 질문에 답을 찾아가며 얻은 은혜의 결과다. 이 책은 저자가 오랜 시간 씨름했던 기독교 영성의 주제들에서 건져 올린 보화들을 모아 매일 말씀 묵상과 기도 훈련을 할 수 있도록 만든 영성훈련집이다. 매년 새로운 본문으로 만들어지는 『순례자의 노트』는 말씀으로 무너진 삶을 다시 세우고 혼란한 세대 속에서 영적 분별력을 갖도록 돕는 길잡이다. 이 책을 따라 훈련하다 보면 하나님 중심의 말씀 묵상과 기도 훈련을 통해 말씀 속에 담긴 하나님의 뜻과 마음을 더욱 분명하게 이해하게 되고, 말씀의 은혜를 통해 기도로 나아가는 체험을 할 수 있을 것이다.",
     ],
     links: {
-      godpeople: "https://mall.godpeople.com/?key=%EC%88%9C%EB%A1%80%EC%9E%90%EC%9D%98%20%EB%85%B8%ED%8A%B8",
+      godpeople: "https://mall.godpeople.com/?G=9791197683701",
       kyobo: "https://product.kyobobook.co.kr/detail/S000001987908",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=284598940",
       yes24: "https://www.yes24.com/product/goods/105503888",
