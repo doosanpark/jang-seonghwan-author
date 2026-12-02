@@ -2,8 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jang-seonghwan-author.netlify.app/</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=182281390</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=175527591</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=169669169</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=140543644</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=139912594</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=124143290</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=118759248</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=116468638</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=111102681</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jang-seonghwan-author.netlify.app/book?no=105503888</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 </urlset>

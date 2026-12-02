@@ -337,7 +337,9 @@ img { max-width: 100%; display: block; }
 .cf-cover--fallback {
   width: 100%;
   aspect-ratio: 3 / 4.25;
-  object-fit: contain;
+  /* 표지마다 비율이 조금씩 달라(810×1200 등) contain이면 좌우 빈 띠가 그림자와 함께 흰 테두리처럼 보인다.
+     틀을 꽉 채우고 넘치는 몇 픽셀만 잘라낸다. */
+  object-fit: cover;
   border-radius: 3px;
   /* 표지가 layout을 밀지 않도록 크기 변화는 transform으로만 준다. */
   transform: scale(0.88);
@@ -864,38 +866,39 @@ img { max-width: 100%; display: block; }
    --------------------------------------------------------------- */
 .authors { border-top: 1px solid var(--color-line); }
 
-.author-grid {
+/* 사진 한 장과 본문을 2단으로 펼쳐 섹션 전체 폭을 쓴다. */
+.author-feature {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 40px;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 80px;
+  align-items: center;
 }
 
-.author-card {
-  display: flex;
-  gap: 36px;
-  padding: 36px;
-  background: var(--color-bg);
+.author-figure {
+  position: relative;
+  margin: 0;
+}
+
+/* 사진 뒤에 살짝 어긋난 면을 깔아 액자처럼 보이게 한다. */
+.author-figure::before {
+  content: "";
+  position: absolute;
+  inset: 28px -28px -28px 28px;
+  background: var(--color-paper-2);
   border: 1px solid var(--color-line);
 }
 
-.author-photo {
-  flex: none;
-  width: 200px;
-  height: 266px;
+.author-portrait {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
   filter: grayscale(1);
 }
 
-.author-photo--mono {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--color-paper-2);
-  font-family: var(--font-serif);
-  font-size: 4.5rem;
-  font-weight: 700;
-  color: #b9ab96;
-}
+.author-body .section-title { margin-bottom: 40px; }
 
 .author-role {
   font-size: 0.75rem;
@@ -907,36 +910,83 @@ img { max-width: 100%; display: block; }
 
 .author-name {
   font-family: var(--font-serif);
-  font-size: 1.9rem;
-  font-weight: 700;
-  line-height: 1.3;
-  margin: 0 0 14px;
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 20px;
 }
 
 .author-bio {
   margin: 0;
-  font-size: 0.95rem;
-  line-height: 1.8;
+  max-width: 34em;
+  font-size: 1.05rem;
+  line-height: 1.9;
   color: var(--color-ink-soft);
   word-break: keep-all;
 }
 
-.author-books {
-  list-style: none;
-  margin: 20px 0 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+.author-facts {
+  margin: 32px 0 0;
+  border-top: 1px solid var(--color-line);
 }
 
-.author-books li {
-  font-size: 0.8rem;
-  padding: 4px 12px;
-  border: 1px solid #d8ccb9;
-  border-radius: 999px;
+.author-facts div {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--color-line);
+  font-size: 0.92rem;
+}
+
+.author-facts dt { color: var(--color-muted); }
+.author-facts dd { margin: 0; color: var(--color-ink); }
+
+.author-shelf-label {
+  margin: 36px 0 14px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--color-muted);
+}
+
+.author-shelf {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.author-shelf-link { display: block; }
+
+.author-shelf-img,
+.author-shelf-img--fallback {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4.25;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 6px 14px rgba(31, 28, 24, 0.14);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.author-shelf-link:hover .author-shelf-img,
+.author-shelf-link:focus-visible .author-shelf-img {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 22px rgba(31, 28, 24, 0.2);
+}
+
+.author-shelf-img--fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  background: var(--color-paper-2);
+  font-size: 0.65rem;
+  text-align: center;
   color: var(--color-ink-soft);
-  background: var(--color-ivory);
 }
 
 /* ---------------------------------------------------------------
@@ -1037,6 +1087,20 @@ img { max-width: 100%; display: block; }
 .contact-list dt { color: var(--color-muted); }
 .contact-list dd { margin: 0; font-weight: 500; text-align: right; }
 .contact-list dd.is-pending { color: #b9ab96; font-weight: 400; }
+.contact-list dd a { color: var(--color-ink); text-decoration: none; border-bottom: 1px solid var(--color-line); }
+.contact-list dd a:hover { color: var(--color-accent); border-color: currentColor; }
+.contact-sns { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 16px; }
+.contact-mail { margin-top: 32px; text-align: center; }
+
+.footer-info {
+  margin-top: 14px;
+  font-style: normal;
+  font-size: 0.82rem;
+  line-height: 1.8;
+  color: #9c9080;
+}
+.footer-info a { color: inherit; text-decoration: none; }
+.footer-info a:hover { color: var(--color-bg); }
 
 /* ---------------------------------------------------------------
    푸터
@@ -1365,13 +1429,15 @@ button:focus-visible {
   .book-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .series-inner { grid-template-columns: 1fr; gap: 56px; }
   .series-shelf { justify-content: flex-start; }
-  .author-grid { grid-template-columns: 1fr; }
+  .author-feature { gap: 56px; }
   .buy-inner { grid-template-columns: 1fr; gap: 48px; }
   .detail-head { grid-template-columns: 360px 1fr; gap: 56px; }
   .nav-links { gap: 28px; }
 }
 
 @media (max-width: 860px) {
+  .author-feature { grid-template-columns: 1fr; gap: 64px; }
+  .author-figure { max-width: 360px; margin-right: 28px; }
   .section { padding: 88px 0; }
   .book-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; }
   .values { grid-template-columns: 1fr; gap: 36px; }
@@ -1428,9 +1494,9 @@ button:focus-visible {
   .book-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; row-gap: 36px; }
   .book-card-title { font-size: 1rem; }
 
-  .author-card { flex-direction: column; gap: 24px; padding: 24px; }
-  .author-photo { width: 100%; height: auto; aspect-ratio: 4 / 5; }
-  .author-photo--mono { height: 160px; aspect-ratio: auto; }
+  .author-name { font-size: 1.9rem; }
+  .author-bio { font-size: 0.98rem; }
+  .author-shelf { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
   .buy { padding: 64px 0; }
   .store-list { grid-template-columns: 1fr; gap: 10px; }
@@ -1445,12 +1511,6 @@ button:focus-visible {
   .spec { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pull-quote { font-size: 1.3rem; padding-left: 18px; }
   .related { margin-top: 72px; padding-top: 48px; }
-}
-
-/* 저자가 한 명일 때는 2단 그리드가 비어 보이므로 한 단으로 좁혀 가운데 둔다. */
-.author-grid--single {
-  grid-template-columns: 1fr;
-  max-width: 640px;
 }
 
 /* 출판사 소개 본문 — 이름의 유래와 지향을 설명하는 문단 */

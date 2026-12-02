@@ -214,7 +214,11 @@ function setupCoverflow(list) {
   );
 
   if (reduceMotion) playBtn.hidden = true;
+  // 첫 화면은 0번에서 가운데 벌까지 미끄러지지 않도록 전환 없이 바로 놓는다.
+  track.classList.add("is-jumping");
   render();
+  void track.offsetWidth;
+  track.classList.remove("is-jumping");
   syncAutoplay();
 }
 
@@ -324,6 +328,30 @@ function setupCatalogue(list) {
   });
 }
 
+// ---------------------------------------------------------------
+// 저자 소개 — 저자 이름이 role에 든 책의 표지를 최신순으로 놓는다.
+// ---------------------------------------------------------------
+const AUTHOR_NAME = "장성환";
+
+function setupAuthorShelf(list) {
+  const shelf = document.getElementById("authorShelf");
+  if (!shelf) return;
+  const books = list.filter((b) => String(b.role).includes(AUTHOR_NAME));
+  shelf.innerHTML = books
+    .map((book) => {
+      const label = book.subtitle ? `${book.title} — ${book.subtitle}` : book.title;
+      return `
+        <li>
+          <a class="author-shelf-link" href="${detailUrl(book)}" title="${escapeHtml(label)}">
+            <img class="author-shelf-img" src="${coverUrl(book)}" alt="${escapeHtml(label)}"
+                 data-title="${escapeHtml(book.title)}" loading="lazy" decoding="async">
+          </a>
+        </li>`;
+    })
+    .join("");
+  setupCoverFallbacks(shelf);
+}
+
 function setupNav() {
   const toggle = document.getElementById("navToggle");
   const links = document.getElementById("navLinks");
@@ -372,6 +400,7 @@ document.addEventListener("DOMContentLoaded", () => {
   setupCoverflow(BOOKS_BY_DATE);
   setupSeries(BOOKS_BY_DATE);
   setupCatalogue(BOOKS_BY_DATE);
+  setupAuthorShelf(BOOKS_BY_DATE);
   setupNav();
   setupHomeLinks();
   setYear();

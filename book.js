@@ -205,7 +205,7 @@ document.addEventListener("DOMContentLoaded", () => {
     renderRelated(book);
     // 쿼리 파라미터로 내용이 갈리므로 제목·공유 정보도 함께 맞춘다.
     const full = book.subtitle ? `${book.title} — ${book.subtitle}` : book.title;
-    document.title = `[B안] ${full} | 후밀리타스`;
+    document.title = `${full} | 후밀리타스`;
     const crumb = document.getElementById("crumbTitle");
     if (crumb) crumb.textContent = book.title;
     const desc = (book.description || [])[0] || full;

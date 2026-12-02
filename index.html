@@ -47,6 +47,19 @@
   "alternateName": "Humilitas",
   "url": "https://jang-seonghwan-author.netlify.app/",
   "description": "말씀 묵상과 영성 훈련, 신학 도서를 펴내는 기독교 출판사.",
+  "email": "siotstory@naver.com",
+  "telephone": "+82-10-8956-0299",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "대신동 91-15 201호",
+    "addressLocality": "서대문구",
+    "addressRegion": "서울특별시",
+    "addressCountry": "KR"
+  },
+  "sameAs": [
+    "https://www.youtube.com/channel/UChEuQBM25zkthvIhVkdtx3Q",
+    "https://www.podbbang.com/channels/4968"
+  ],
   "founder": {
     "@type": "Person",
     "name": "장성환"
@@ -198,26 +211,24 @@
   <!-- 전체 도서 -->
 
   <section id="authors" class="section section--alt authors" aria-labelledby="authorsTitle">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">AUTHORS</p>
-          <h2 class="section-title" id="authorsTitle">저자 소개</h2>
-        </div>
-      </div>
-      <div class="author-grid author-grid--single">
-        <article class="author-card">
-          <img class="author-photo" src="author.jpg" alt="장성환 목사" width="200" height="266" loading="lazy">
-          <div>
-            <p class="author-role">저자 · 목사 · 사진</p>
-            <h3 class="author-name">장성환</h3>
-            <p class="author-bio">매년 「순례자의 노트」를 집필하며 성도들과 함께 말씀묵상과 기도훈련의 길을 걷습니다. 「십자가 영성」에는 일상 속 은혜를 포착한 사진을 담았습니다.</p>
-            <ul class="author-books" aria-label="장성환의 책">
-              <li>순례자의 노트 2022–2026</li>
-              <li>십자가 영성 (사진)</li>
-            </ul>
-          </div>
-        </article>
+    <div class="container author-feature">
+      <figure class="author-figure">
+        <img class="author-portrait" src="author.jpg" alt="장성환 목사" width="600" height="798" loading="lazy">
+      </figure>
+      <div class="author-body">
+        <p class="eyebrow">AUTHOR</p>
+        <h2 class="section-title" id="authorsTitle">저자 소개</h2>
+        <p class="author-role">저자 · 목사 · 사진</p>
+        <h3 class="author-name">장성환</h3>
+        <p class="author-bio">매년 「순례자의 노트」를 집필하며 성도들과 함께 말씀묵상과 기도훈련의 길을 걷습니다. 「십자가 영성」에는 일상 속 은혜를 포착한 사진을 담았습니다.</p>
+        <dl class="author-facts">
+          <div><dt>사역</dt><dd>창의진교회 담임목사</dd></div>
+          <div><dt>집필</dt><dd>「순례자의 노트」 2022–2026</dd></div>
+          <div><dt>사진</dt><dd>「십자가 영성」</dd></div>
+        </dl>
+        <p class="author-shelf-label">장성환의 책</p>
+        <!-- 표지 목록은 script.js가 도서 데이터에서 저자 이름으로 골라 채운다 -->
+        <ul class="author-shelf" id="authorShelf" aria-label="장성환의 책"></ul>
       </div>
     </div>
   </section>
@@ -262,11 +273,18 @@
         <p class="contact-lead">저술, 출판, 제휴 관련 문의는 아래 연락처로 보내 주세요.</p>
         <dl class="contact-list">
           <div><dt>출판사</dt><dd>후밀리타스 (Humilitas)</dd></div>
-          <!-- 이메일이 정해지면: <dd><a href="mailto:주소">주소</a></dd> 로 바꾸고 아래 버튼 주석을 푼다 -->
-          <div><dt>이메일</dt><dd class="is-pending">준비 중</dd></div>
-          <div><dt>SNS</dt><dd class="is-pending">준비 중</dd></div>
+          <div><dt>주소</dt><dd>서울시 서대문구 대신동 91-15 201호</dd></div>
+          <div><dt>연락처</dt><dd><a href="tel:010-8956-0299">010-8956-0299</a></dd></div>
+          <div><dt>이메일</dt><dd><a href="mailto:siotstory@naver.com">siotstory@naver.com</a></dd></div>
+          <div>
+            <dt>SNS</dt>
+            <dd class="contact-sns">
+              <a href="https://www.youtube.com/channel/UChEuQBM25zkthvIhVkdtx3Q" target="_blank" rel="noopener noreferrer">YouTube<span class="sr-only">(새 창에서 열림)</span></a>
+              <a href="https://www.podbbang.com/channels/4968" target="_blank" rel="noopener noreferrer">팟빵 팟캐스트<span class="sr-only">(새 창에서 열림)</span></a>
+            </dd>
+          </div>
         </dl>
-        <!-- <a class="btn btn-primary btn-block" href="mailto:주소" style="margin-top:32px">문의 메일 보내기</a> -->
+        <a class="btn btn-primary btn-block contact-mail" href="mailto:siotstory@naver.com">문의 메일 보내기</a>
       </div>
     </div>
   </section>
@@ -279,6 +297,10 @@
     <div class="footer-brand">
       <span class="logo-lat">HUMILITAS</span>
       <p>말씀 묵상과 영성 훈련, 신학 도서를 펴내는 기독교 출판사</p>
+      <address class="footer-info">
+        서울시 서대문구 대신동 91-15 201호<br>
+        <a href="tel:010-8956-0299">010-8956-0299</a> · <a href="mailto:siotstory@naver.com">siotstory@naver.com</a>
+      </address>
     </div>
     <nav class="footer-cols" aria-label="바닥글 메뉴">
       <div>
