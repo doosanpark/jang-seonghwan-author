@@ -869,13 +869,14 @@ img { max-width: 100%; display: block; }
 /* 사진 한 장과 본문을 2단으로 펼쳐 섹션 전체 폭을 쓴다. */
 .author-feature {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
   gap: 80px;
   align-items: center;
 }
 
 .author-figure {
   position: relative;
+  max-width: 380px;
   margin: 0;
 }
 
@@ -1437,7 +1438,7 @@ button:focus-visible {
 
 @media (max-width: 860px) {
   .author-feature { grid-template-columns: 1fr; gap: 64px; }
-  .author-figure { max-width: 360px; margin-right: 28px; }
+  .author-figure { max-width: 300px; margin-right: 28px; }
   .section { padding: 88px 0; }
   .book-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; }
   .values { grid-template-columns: 1fr; gap: 36px; }
