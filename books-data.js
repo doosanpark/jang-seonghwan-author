@@ -20,7 +20,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "",
-      booklab: "https://www.book.co.kr/essay_ver2/bshop/prd_view.php?prdcode=2603100002",
       kyobo: "https://product.kyobobook.co.kr/detail/S000219438711",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388044150",
       yes24: "https://www.yes24.com/product/goods/182281390",
@@ -47,7 +46,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "",
-      booklab: "https://www.book.co.kr/essay_ver2/bshop/prd_view.php?prdcode=2601220002",
       kyobo: "https://product.kyobobook.co.kr/detail/S000219080834",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=384750259",
       yes24: "https://www.yes24.com/product/goods/175527591",
@@ -69,7 +67,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "",
-      booklab: "https://www.book.co.kr/essay_ver2/bshop/prd_view.php?prdcode=2512170003",
       kyobo: "https://product.kyobobook.co.kr/detail/S000218845893",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=381536398",
       yes24: "https://www.yes24.com/product/goods/169669169",
@@ -91,7 +88,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "",
-      booklab: "https://www.book.co.kr/essay_ver2/bshop/prd_view.php?prdcode=2412260001",
       kyobo: "https://product.kyobobook.co.kr/detail/S000215068400",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=354579818",
       yes24: "https://www.yes24.com/product/goods/140543644",
@@ -117,7 +113,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "",
-      booklab: "https://www.book.co.kr/essay_ver2/bshop/prd_view.php?prdcode=2412040004",
       kyobo: "https://product.kyobobook.co.kr/detail/S000214921886",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=353409300",
       yes24: "https://www.yes24.com/product/goods/139912594",
@@ -139,7 +134,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "",
-      booklab: "https://www.book.co.kr/essay_ver2/bshop/prd_view.php?prdcode=2312120001",
       kyobo: "https://product.kyobobook.co.kr/detail/S000211686069",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=330432297",
       yes24: "https://www.yes24.com/product/goods/124143290",
@@ -163,7 +157,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "https://mall.godpeople.com/?G=9791197683725",
-      booklab: "https://www.book.co.kr/essay_ver2/bshop/prd_view.php?prdcode=2305030001",
       kyobo: "https://product.kyobobook.co.kr/detail/S000201943001",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=316311217",
       yes24: "https://www.yes24.com/product/goods/118759248",
@@ -186,7 +179,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "https://mall.godpeople.com/?G=9791197683718",
-      booklab: "",
       kyobo: "https://product.kyobobook.co.kr/detail/S000200529462",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=307475294",
       yes24: "https://www.yes24.com/product/goods/116468638",
@@ -210,7 +202,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "https://mall.godpeople.com/?G=9791197683756",
-      booklab: "https://www.book.co.kr/essay_ver2/bshop/prd_view.php?prdcode=2207220003",
       kyobo: "https://product.kyobobook.co.kr/detail/S000061532915",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=298690589",
       yes24: "https://www.yes24.com/product/goods/111102681",
@@ -232,7 +223,6 @@ const BOOKS = [
     ],
     links: {
       godpeople: "https://mall.godpeople.com/?G=9791197683701",
-      booklab: "",
       kyobo: "https://product.kyobobook.co.kr/detail/S000001987908",
       aladin: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=284598940",
       yes24: "https://www.yes24.com/product/goods/105503888",
