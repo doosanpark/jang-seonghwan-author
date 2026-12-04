@@ -73,10 +73,23 @@ img { max-width: 100%; display: block; }
 
 .logo {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 12px;
   color: var(--color-ink);
   text-decoration: none;
+}
+
+/* 손글씨 로고 이미지. 비율 296:200 */
+.logo-img {
+  display: block;
+  height: 58px;
+  width: auto;
+}
+
+.footer-logo {
+  display: block;
+  height: 76px;
+  width: auto;
 }
 
 .logo-lat {
@@ -1120,7 +1133,6 @@ img { max-width: 100%; display: block; }
   padding-bottom: 56px;
 }
 
-.footer-brand .logo-lat { color: var(--color-bg); }
 
 .footer-brand p {
   margin: 16px 0 0;
@@ -1451,8 +1463,8 @@ button:focus-visible {
   :root { --header-h: 60px; }
 
   .container { padding: 0 20px; }
-  .logo-lat { font-size: 1.05rem; }
-  .logo-ko { font-size: 0.7rem; }
+  .logo-img { height: 48px; }
+  .footer-logo { height: 64px; }
 
   .nav-toggle { display: flex; }
   .nav-links {
